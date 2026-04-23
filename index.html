@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minigame Project</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<main>
+  <h1>Minigame Project</h1>
+
+  <p>Score: <span id="scoreDisplay">0</span></p>
+  <p>Time left: <span id="timerDisplay">60</span></p>
+
+  <button id="clickButton">Click me!</button>
+
+  <div id="gameOverSection" style="display: none;">
+    <h2>Game Over</h2>
+    <p>Your score: <span id="finalScore">0</span></p>
+
+    <!-- FIXED INPUT -->
+    <input id="nameInput" type="text" placeholder="Enter your name" />
+
+    <button id="submitButton">Submit Score</button>
+
+    <p id="message"></p>
+  </div>
+
+  <section>
+    <h2>Scoreboard</h2>
+    <ul id="scoreboardList"></ul>
+  </section>
+</main>
+
+<!-- SIGNATURE FIXED POSITION -->
+<p id="signature">Layla Mohammed</p>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
