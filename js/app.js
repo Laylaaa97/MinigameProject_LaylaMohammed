@@ -21,11 +21,9 @@ const submitButton = document.getElementById("submitButton");
 const message = document.getElementById("message");
 const scoreboardList = document.getElementById("scoreboardList");
 
-// Event listeners
 clickButton.addEventListener("click", increaseScore);
 submitButton.addEventListener("click", submitScore);
 
-// Initial UI
 scoreDisplay.innerText = score;
 timerDisplay.innerText = timeLeft;
 loadScoreboard();
